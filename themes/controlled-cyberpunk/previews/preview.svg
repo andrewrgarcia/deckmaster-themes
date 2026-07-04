@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#05070d"/>
+  <g stroke="#00f0ff" stroke-width="2" opacity="0.45"><path d="M0 430h960M0 470h960M0 510h960M480 300 0 540M480 300 960 540M480 300 480 540"/></g>
+  <text x="78" y="150" font-size="56" font-family="Arial, sans-serif" font-weight="800" fill="#e8fbff">Controlled Cyberpunk</text>
+  <text x="82" y="202" font-size="26" font-family="Arial, sans-serif" fill="#7c95a3">neon systems, readable slides</text>
+  <rect x="78" y="248" width="420" height="90" fill="#0d1524" stroke="#00f0ff" stroke-width="3"/>
+</svg>

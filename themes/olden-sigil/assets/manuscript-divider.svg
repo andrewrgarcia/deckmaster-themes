@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 120" role="img" aria-label="Manuscript divider ornament">
+  <rect width="760" height="120" fill="none"/>
+  <g fill="none" stroke="#6f3f24" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 60h245M475 60h245"/>
+    <path d="M316 60c24-44 104-44 128 0-24 44-104 44-128 0Z"/>
+    <circle cx="380" cy="60" r="18" fill="#9b6a3a" stroke="#6f3f24"/>
+    <path d="M286 60c-18-22-42-22-60 0 18 22 42 22 60 0ZM474 60c18-22 42-22 60 0-18 22-42 22-60 0Z"/>
+  </g>
+</svg>

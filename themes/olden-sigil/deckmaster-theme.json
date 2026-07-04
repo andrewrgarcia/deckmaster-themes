@@ -1,0 +1,72 @@
+{
+  "schema_version": "0.1",
+  "id": "olden-sigil",
+  "name": "Olden Sigil",
+  "description": "An ordered papyrus-cream theme with subtle sigils, manuscript ornaments, and quiet classical structure.",
+  "author": "DeckMaster contributors",
+  "license": "MIT",
+  "preview": "previews/preview.svg",
+  "tags": [
+    "classical",
+    "ornamental",
+    "ordered",
+    "cream"
+  ],
+  "tokens": {
+    "background": "#efe1bd",
+    "foreground": "#2a2118",
+    "accent": "#6f3f24",
+    "accent_2": "#9b6a3a",
+    "accent_3": "#3f4d2f",
+    "muted": "#78664f",
+    "panel": "#f7edd2",
+    "border": "#5a422d",
+    "shadow": "rgba(42,33,24,0.22)"
+  },
+  "typography": {
+    "heading": "Georgia, 'Times New Roman', serif",
+    "body": "Inter, system-ui, sans-serif",
+    "mono": "SFMono-Regular, Consolas, monospace",
+    "tone": "classical headings with clean modern body text"
+  },
+  "layout": {
+    "density": "balanced",
+    "corner_radius": "slight",
+    "preferred_composition": "centered titles, ornamental corners, thin dividers, calm rhythm"
+  },
+  "assets": [
+    {
+      "id": "corner-sigil",
+      "path": "assets/corner-sigil.svg",
+      "role": "ornament",
+      "mime": "image/svg+xml",
+      "description": "A subtle circular sigil for corners and title slides.",
+      "recommended_use": "Place in low opacity at slide corners or behind section numbers.",
+      "placement": "corner",
+      "safe_area": "ornamental"
+    },
+    {
+      "id": "manuscript-divider",
+      "path": "assets/manuscript-divider.svg",
+      "role": "divider",
+      "mime": "image/svg+xml",
+      "description": "A symmetrical manuscript divider for transitions and headings.",
+      "recommended_use": "Use between title and subtitle or above footer notes.",
+      "placement": "header",
+      "safe_area": "ornamental"
+    },
+    {
+      "id": "papyrus-grain",
+      "path": "assets/papyrus-grain.svg",
+      "role": "texture",
+      "mime": "image/svg+xml",
+      "description": "A soft papyrus grain texture for warm classical backgrounds.",
+      "recommended_use": "Use as a full-slide low-opacity background texture.",
+      "placement": "full-slide",
+      "safe_area": "bleed"
+    }
+  ],
+  "prompts": {
+    "apply": "prompts/apply.md"
+  }
+}

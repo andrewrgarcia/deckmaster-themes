@@ -1,0 +1,72 @@
+{
+  "schema_version": "0.1",
+  "id": "neo-brutalist-fire",
+  "name": "Neo-Brutalist Fire",
+  "description": "A sharp web-native theme with bold blocks, hot accents, hand-drawn texture, and professional neo-brutalist energy.",
+  "author": "DeckMaster contributors",
+  "license": "MIT",
+  "preview": "previews/preview.svg",
+  "tags": [
+    "neo-brutalist",
+    "bold",
+    "web",
+    "high-energy"
+  ],
+  "tokens": {
+    "background": "#fff4d6",
+    "foreground": "#15110c",
+    "accent": "#ff4f1f",
+    "accent_2": "#1f6fff",
+    "accent_3": "#ffd400",
+    "muted": "#6a5848",
+    "panel": "#ffffff",
+    "border": "#15110c",
+    "shadow": "#15110c"
+  },
+  "typography": {
+    "heading": "Inter Black, Arial Black, system-ui, sans-serif",
+    "body": "Inter, system-ui, sans-serif",
+    "mono": "SFMono-Regular, Consolas, monospace",
+    "tone": "heavy headings, compact labels, confident body copy"
+  },
+  "layout": {
+    "density": "balanced",
+    "corner_radius": "sharp",
+    "preferred_composition": "large title slabs, offset sticker assets, thick borders, visible shadows, one bold accent per slide"
+  },
+  "assets": [
+    {
+      "id": "jagged-fire-blob",
+      "path": "assets/jagged-fire-blob.svg",
+      "role": "sticker",
+      "mime": "image/svg+xml",
+      "description": "A jagged orange abstract shape for loud corners and title slides.",
+      "recommended_use": "Place partially off-slide or behind short titles at 20-40 percent opacity.",
+      "placement": "corner",
+      "safe_area": "ornamental"
+    },
+    {
+      "id": "scribble-burst",
+      "path": "assets/scribble-burst.svg",
+      "role": "ornament",
+      "mime": "image/svg+xml",
+      "description": "A hand-drawn black burst texture that adds rough human energy.",
+      "recommended_use": "Use as a small accent near section labels or CTA boxes.",
+      "placement": "free",
+      "safe_area": "ornamental"
+    },
+    {
+      "id": "block-shadow-frame",
+      "path": "assets/block-shadow-frame.svg",
+      "role": "frame",
+      "mime": "image/svg+xml",
+      "description": "A thick black frame with offset blue and yellow shadow blocks.",
+      "recommended_use": "Use around quotes, diagrams, or title cards.",
+      "placement": "full-slide",
+      "safe_area": "content-safe"
+    }
+  ],
+  "prompts": {
+    "apply": "prompts/apply.md"
+  }
+}

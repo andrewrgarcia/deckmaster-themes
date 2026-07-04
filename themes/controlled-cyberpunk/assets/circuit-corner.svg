@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Neon circuit corner ornament">
+  <rect width="320" height="320" fill="none"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M42 278V82h92M42 228h72l38-38h72M42 168h118l28-28h88M42 108h54l34 34" stroke="#00f0ff" stroke-width="10"/>
+    <path d="M146 82h92v92M214 174v60h60M156 228h40" stroke="#ff3df2" stroke-width="8"/>
+    <circle cx="134" cy="82" r="14" fill="#b7ff2a"/>
+    <circle cx="276" cy="140" r="12" fill="#00f0ff"/>
+    <circle cx="274" cy="234" r="12" fill="#ff3df2"/>
+  </g>
+</svg>

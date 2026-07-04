@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#fff4d6"/>
+  <rect x="70" y="80" width="520" height="100" fill="#ff4f1f" stroke="#15110c" stroke-width="8"/>
+  <text x="96" y="147" font-size="58" font-family="Arial Black, sans-serif" fill="#15110c">BRUTAL FIRE</text>
+  <rect x="86" y="210" width="370" height="58" fill="#ffffff" stroke="#15110c" stroke-width="5"/>
+  <text x="108" y="248" font-size="28" font-family="Arial, sans-serif" fill="#15110c">bold, sharp, web-native</text>
+  <path d="M680 112 730 60l34 72 80-22-40 74 78 36-88 15 8 90-70-58-72 50 20-88-84-44 88-20Z" fill="#ffd400" stroke="#15110c" stroke-width="8"/>
+</svg>

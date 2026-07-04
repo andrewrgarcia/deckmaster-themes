@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.1",
+  "themes": [
+    {
+      "id": "neo-brutalist-fire",
+      "path": "themes/neo-brutalist-fire",
+      "name": "Neo-Brutalist Fire"
+    },
+    {
+      "id": "olden-sigil",
+      "path": "themes/olden-sigil",
+      "name": "Olden Sigil"
+    },
+    {
+      "id": "controlled-cyberpunk",
+      "path": "themes/controlled-cyberpunk",
+      "name": "Controlled Cyberpunk"
+    },
+    {
+      "id": "consultant-ai-clean",
+      "path": "themes/consultant-ai-clean",
+      "name": "Consultant AI Clean"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "0.1",
+  "id": "consultant-ai-clean",
+  "name": "Consultant AI Clean",
+  "description": "A polished institution-ready theme with smart AI-forward accents, crisp panels, and premium consulting-deck composure.",
+  "author": "DeckMaster contributors",
+  "license": "MIT",
+  "preview": "previews/preview.svg",
+  "tags": [
+    "consulting",
+    "professional",
+    "ai",
+    "institutional"
+  ],
+  "tokens": {
+    "background": "#f7f4ec",
+    "foreground": "#111827",
+    "accent": "#3457ff",
+    "accent_2": "#11a7a0",
+    "accent_3": "#ff8a3d",
+    "muted": "#667085",
+    "panel": "#ffffff",
+    "border": "#d8d2c4",
+    "shadow": "rgba(17,24,39,0.10)"
+  },
+  "typography": {
+    "heading": "Inter, Aptos Display, system-ui, sans-serif",
+    "body": "Inter, Aptos, system-ui, sans-serif",
+    "mono": "SFMono-Regular, Consolas, monospace",
+    "tone": "executive, crisp, evidence-forward"
+  },
+  "layout": {
+    "density": "spacious",
+    "corner_radius": "slight",
+    "preferred_composition": "clean title blocks, structured evidence panels, subtle AI/network ornamentation"
+  },
+  "assets": [
+    {
+      "id": "ai-orbit-map",
+      "path": "assets/ai-orbit-map.svg",
+      "role": "background",
+      "mime": "image/svg+xml",
+      "description": "A subtle AI orbit/network map for executive and institutional slides.",
+      "recommended_use": "Use lightly behind title slides or as a side ornament on analysis slides.",
+      "placement": "full-slide",
+      "safe_area": "bleed"
+    },
+    {
+      "id": "executive-corner-frame",
+      "path": "assets/executive-corner-frame.svg",
+      "role": "frame",
+      "mime": "image/svg+xml",
+      "description": "A crisp corner frame for executive deck structure.",
+      "recommended_use": "Use around slide titles, recommendation boxes, or section headers.",
+      "placement": "corner",
+      "safe_area": "content-safe"
+    },
+    {
+      "id": "signal-ribbon",
+      "path": "assets/signal-ribbon.svg",
+      "role": "divider",
+      "mime": "image/svg+xml",
+      "description": "A clean gradient signal ribbon for AI-forward section breaks.",
+      "recommended_use": "Use as a footer divider, section separator, or highlight strip.",
+      "placement": "footer",
+      "safe_area": "ornamental"
+    }
+  ],
+  "prompts": {
+    "apply": "prompts/apply.md"
+  }
+}

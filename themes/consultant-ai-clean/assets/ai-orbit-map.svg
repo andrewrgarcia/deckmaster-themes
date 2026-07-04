@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Subtle AI orbit network map">
+  <rect width="960" height="540" fill="none"/>
+  <g fill="none" stroke="#3457ff" stroke-width="2" opacity="0.20">
+    <ellipse cx="640" cy="262" rx="220" ry="96" transform="rotate(-12 640 262)"/>
+    <ellipse cx="640" cy="262" rx="170" ry="168" transform="rotate(28 640 262)"/>
+    <path d="M456 208c92-72 230-88 354-22M432 326c144 65 284 55 415-30"/>
+  </g>
+  <g fill="#3457ff" opacity="0.55">
+    <circle cx="474" cy="210" r="7"/><circle cx="616" cy="132" r="6"/><circle cx="812" cy="184" r="8"/><circle cx="438" cy="326" r="6"/><circle cx="654" cy="384" r="7"/><circle cx="838" cy="292" r="6"/>
+  </g>
+  <g stroke="#11a7a0" stroke-width="2" opacity="0.24"><path d="M474 210 616 132 812 184M438 326 654 384 838 292M616 132 654 384"/></g>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "name": "deckmaster-themes",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "validate": "tsx tools/validate-theme.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "tsx": "^4.20.0",
+    "typescript": "^5.5.3"
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-label="Hand drawn scribble burst">
+  <rect width="360" height="360" fill="none"/>
+  <g fill="none" stroke="#15110c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M178 28v68M178 264v68M32 180h68M260 180h68"/>
+    <path d="m75 73 48 48M236 236l48 48M284 75l-48 48M124 236l-48 48"/>
+    <path d="M174 136c38-24 72 14 45 47-29 36-88 10-68-31 13-26 53-34 79-15"/>
+    <path d="M128 168c25-70 116-52 118 13 2 75-109 86-132 23" stroke="#ff4f1f"/>
+  </g>
+</svg>

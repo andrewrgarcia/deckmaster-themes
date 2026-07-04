@@ -1,0 +1,72 @@
+{
+  "schema_version": "0.1",
+  "id": "controlled-cyberpunk",
+  "name": "Controlled Cyberpunk",
+  "description": "A restrained dark technical theme with neon grid accents, cyan-magenta circuitry, and readable cyberpunk atmosphere.",
+  "author": "DeckMaster contributors",
+  "license": "MIT",
+  "preview": "previews/preview.svg",
+  "tags": [
+    "cyberpunk",
+    "technical",
+    "dark",
+    "neon"
+  ],
+  "tokens": {
+    "background": "#05070d",
+    "foreground": "#e8fbff",
+    "accent": "#00f0ff",
+    "accent_2": "#ff3df2",
+    "accent_3": "#b7ff2a",
+    "muted": "#7c95a3",
+    "panel": "#0d1524",
+    "border": "#1f4455",
+    "shadow": "rgba(0,240,255,0.22)"
+  },
+  "typography": {
+    "heading": "Space Grotesk, Inter, system-ui, sans-serif",
+    "body": "Inter, system-ui, sans-serif",
+    "mono": "SFMono-Regular, Consolas, monospace",
+    "tone": "sharp technical headings, readable body text, restrained neon labels"
+  },
+  "layout": {
+    "density": "balanced",
+    "corner_radius": "sharp",
+    "preferred_composition": "dark background, neon edge framing, calm central content zones"
+  },
+  "assets": [
+    {
+      "id": "neon-grid-floor",
+      "path": "assets/neon-grid-floor.svg",
+      "role": "background",
+      "mime": "image/svg+xml",
+      "description": "A controlled cyan perspective grid for dark technical slides.",
+      "recommended_use": "Use as a lower-third or full-slide background at low opacity.",
+      "placement": "full-slide",
+      "safe_area": "bleed"
+    },
+    {
+      "id": "circuit-corner",
+      "path": "assets/circuit-corner.svg",
+      "role": "ornament",
+      "mime": "image/svg+xml",
+      "description": "A neon circuit corner ornament with cyan and magenta lines.",
+      "recommended_use": "Place in corners to frame title or diagram slides.",
+      "placement": "corner",
+      "safe_area": "ornamental"
+    },
+    {
+      "id": "scanline-frame",
+      "path": "assets/scanline-frame.svg",
+      "role": "frame",
+      "mime": "image/svg+xml",
+      "description": "A subtle scanline frame for technical content panels.",
+      "recommended_use": "Use around architecture diagrams, code snippets, or dense analysis.",
+      "placement": "full-slide",
+      "safe_area": "content-safe"
+    }
+  ],
+  "prompts": {
+    "apply": "prompts/apply.md"
+  }
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Classical corner sigil">
+  <rect width="320" height="320" fill="none"/>
+  <g fill="none" stroke="#6f3f24" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="160" cy="160" r="112"/>
+    <circle cx="160" cy="160" r="72"/>
+    <path d="M160 48v224M48 160h224M82 82l156 156M238 82 82 238"/>
+    <path d="M160 86c26 26 26 122 0 148-26-26-26-122 0-148Z"/>
+    <path d="M86 160c26-26 122-26 148 0-26 26-122 26-148 0Z"/>
+  </g>
+  <circle cx="160" cy="160" r="18" fill="#9b6a3a"/>
+</svg>

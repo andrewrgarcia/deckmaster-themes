@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Jagged orange neo-brutalist blob">
+  <rect width="640" height="420" fill="none"/>
+  <path d="M78 205 134 55l68 88 74-116 39 139 112-63-24 118 146-8-105 72 84 85-142-18-9 72-88-74-87 52 18-94-145 31 86-92Z" fill="#ff4f1f" stroke="#15110c" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M168 219c44-36 103-50 176-41M137 270c84-32 175-37 273-14M230 106l42 68M418 173l-72 50" fill="none" stroke="#15110c" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="478" cy="110" r="32" fill="#ffd400" stroke="#15110c" stroke-width="12"/>
+</svg>

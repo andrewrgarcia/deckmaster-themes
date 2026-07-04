@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#f7f4ec"/>
+  <text x="82" y="142" font-size="52" font-family="Arial, sans-serif" font-weight="800" fill="#111827">Consultant AI Clean</text>
+  <text x="86" y="194" font-size="25" font-family="Arial, sans-serif" fill="#667085">institution-ready, smart, modern</text>
+  <rect x="82" y="250" width="250" height="116" rx="10" fill="#ffffff" stroke="#d8d2c4"/>
+  <rect x="358" y="250" width="250" height="116" rx="10" fill="#ffffff" stroke="#d8d2c4"/>
+  <path d="M70 438c180-50 300-50 460 0s260 40 360-5" fill="none" stroke="#3457ff" stroke-width="8" stroke-linecap="round"/>
+</svg>

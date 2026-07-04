@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Cyberpunk scanline frame">
+  <rect width="960" height="540" fill="none"/>
+  <rect x="56" y="52" width="848" height="436" fill="none" stroke="#00f0ff" stroke-width="4" opacity="0.7"/>
+  <path d="M56 118h848M56 422h848" stroke="#00f0ff" stroke-width="2" opacity="0.35"/>
+  <g stroke="#ff3df2" stroke-width="5" opacity="0.8">
+    <path d="M56 52h110M56 52v84M904 488H794M904 488v-84"/>
+  </g>
+  <g stroke="#e8fbff" stroke-width="1" opacity="0.08">
+    <path d="M64 160h832M64 190h832M64 220h832M64 250h832M64 280h832M64 310h832M64 340h832M64 370h832"/>
+  </g>
+</svg>

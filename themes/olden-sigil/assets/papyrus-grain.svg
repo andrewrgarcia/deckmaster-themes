@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Papyrus grain texture">
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="14"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.45 0 0 0 0 0.32 0 0 0 0 0.18 0 0 0 0.16 0"/>
+    </filter>
+  </defs>
+  <rect width="960" height="540" fill="#efe1bd"/>
+  <rect width="960" height="540" filter="url(#grain)" opacity="0.35"/>
+  <path d="M0 96c122-18 214 8 326-7 118-16 260-25 420 4 68 12 139 14 214 4M0 402c169 22 317-18 470 2 172 23 310 20 490-8" fill="none" stroke="#9b6a3a" stroke-width="3" opacity="0.18"/>
+</svg>

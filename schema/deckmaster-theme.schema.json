@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://deckmaster.dev/schemas/deckmaster-theme.schema.json",
+  "title": "DeckMaster Theme",
+  "description": "A portable AI-readable theme pack for DeckMaster decks.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "description",
+    "author",
+    "license",
+    "tokens",
+    "assets",
+    "prompts"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "pattern": "^0\\.1$"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,62}[a-z0-9]$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 80
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 280
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "homepage": {
+      "type": "string"
+    },
+    "preview": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 32
+      },
+      "uniqueItems": true
+    },
+    "tokens": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      },
+      "required": [
+        "background",
+        "foreground",
+        "accent",
+        "muted"
+      ],
+      "properties": {
+        "background": {
+          "type": "string"
+        },
+        "foreground": {
+          "type": "string"
+        },
+        "accent": {
+          "type": "string"
+        },
+        "accent_2": {
+          "type": "string"
+        },
+        "accent_3": {
+          "type": "string"
+        },
+        "muted": {
+          "type": "string"
+        },
+        "panel": {
+          "type": "string"
+        },
+        "border": {
+          "type": "string"
+        },
+        "shadow": {
+          "type": "string"
+        }
+      }
+    },
+    "typography": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "heading": {
+          "type": "string"
+        },
+        "body": {
+          "type": "string"
+        },
+        "mono": {
+          "type": "string"
+        },
+        "tone": {
+          "type": "string"
+        }
+      }
+    },
+    "layout": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "density": {
+          "enum": [
+            "spacious",
+            "balanced",
+            "compact"
+          ]
+        },
+        "corner_radius": {
+          "enum": [
+            "sharp",
+            "slight",
+            "soft"
+          ]
+        },
+        "preferred_composition": {
+          "type": "string"
+        }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "path",
+          "role",
+          "mime",
+          "description"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{1,62}[a-z0-9]$"
+          },
+          "path": {
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "background",
+              "ornament",
+              "texture",
+              "frame",
+              "divider",
+              "icon",
+              "sticker",
+              "pattern"
+            ]
+          },
+          "mime": {
+            "enum": [
+              "image/svg+xml",
+              "image/png",
+              "image/jpeg",
+              "image/webp",
+              "image/gif"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 8,
+            "maxLength": 260
+          },
+          "recommended_use": {
+            "type": "string",
+            "maxLength": 260
+          },
+          "placement": {
+            "enum": [
+              "full-slide",
+              "corner",
+              "edge",
+              "header",
+              "footer",
+              "inline",
+              "background",
+              "free"
+            ]
+          },
+          "safe_area": {
+            "enum": [
+              "bleed",
+              "content-safe",
+              "ornamental"
+            ]
+          }
+        }
+      }
+    },
+    "prompts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "apply"
+      ],
+      "properties": {
+        "apply": {
+          "type": "string"
+        },
+        "system": {
+          "type": "string"
+        },
+        "negative": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

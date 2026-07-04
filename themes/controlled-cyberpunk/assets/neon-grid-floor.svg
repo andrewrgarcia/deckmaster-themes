@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Controlled neon perspective grid">
+  <rect width="960" height="540" fill="#05070d"/>
+  <g stroke="#00f0ff" stroke-width="2" opacity="0.45">
+    <path d="M0 430h960M0 470h960M0 505h960M0 535h960"/>
+    <path d="M480 300 0 540M480 300 120 540M480 300 240 540M480 300 360 540M480 300 480 540M480 300 600 540M480 300 720 540M480 300 840 540M480 300 960 540"/>
+  </g>
+  <path d="M0 350h960" stroke="#ff3df2" stroke-width="3" opacity="0.5"/>
+  <circle cx="480" cy="300" r="4" fill="#b7ff2a" opacity="0.8"/>
+</svg>
