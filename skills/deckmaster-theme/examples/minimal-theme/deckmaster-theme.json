@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1",
+  "id": "minimal-theme",
+  "name": "Minimal Theme",
+  "description": "A tiny example DeckMaster theme pack for testing the schema.",
+  "author": "DeckMaster contributor",
+  "license": "MIT",
+  "preview": "previews/preview.svg",
+  "tags": [
+    "minimal",
+    "example"
+  ],
+  "tokens": {
+    "background": "#ffffff",
+    "foreground": "#111111",
+    "accent": "#2563eb",
+    "muted": "#64748b",
+    "panel": "#f8fafc",
+    "border": "#cbd5e1"
+  },
+  "assets": [
+    {
+      "id": "simple-frame",
+      "path": "assets/simple-frame.svg",
+      "role": "frame",
+      "mime": "image/svg+xml",
+      "description": "A simple rectangular frame.",
+      "placement": "full-slide",
+      "safe_area": "ornamental"
+    },
+    {
+      "id": "simple-dot",
+      "path": "assets/simple-dot.svg",
+      "role": "ornament",
+      "mime": "image/svg+xml",
+      "description": "A small circular ornament.",
+      "placement": "corner",
+      "safe_area": "ornamental"
+    }
+  ],
+  "prompts": {
+    "apply": "prompts/apply.md"
+  }
+}
